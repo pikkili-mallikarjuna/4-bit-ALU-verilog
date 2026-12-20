@@ -16,7 +16,7 @@ Tested with A = 10 and B = 6 for all 8 operations.
 ## Files
 - alu.v: ALU design
 - alutestbench.v: testbench
-- waveform.png: simulation waveform showing all 8 operations
+- testbench waveform.png: simulation waveform showing all 8 operations
 
 ## Tools
 Verilog, ModelSim
